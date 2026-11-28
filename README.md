@@ -18,15 +18,16 @@ Outside tech, I'm an **award-winning Shaolin Kung Fu instructor** and a **Hip-Ho
 
 ## 🚀 Currently
 
-* 🔭 Pursuing my undergraduate degree in **Computer Science**
+* 🎓 Wrapping up my **B.Sc. in Computer Science** at BRAC University (graduating **Jan 2027**)
+* 🧠 Undergraduate thesis, **NeuroVentura** — multimodal Alzheimer's risk & progression prediction using **3D DenseNet-121 (MONAI)** and **XGBoost**
+* 💼 Completed an **ML Engineering Internship at FlyRank AI**, where I built a search discoverability capstone using embeddings, clustering, and opportunity modeling
 * 🤖 Diving deeper into **Machine Learning & Artificial Intelligence**
-* 🧠 Exploring **Neural Networks, ML Architectures, and Data-driven systems**
+* 🌱 Exploring **Neural Networks, ML Architectures, and Data-driven systems**
 * 🧬 Exploring **Bioinformatics & Computational Biology**
 * 💻 Building and experimenting with **Machine Learning, Full-Stack and AI projects**
-* 🌱 Always learning something new
+* 🤝 Open to **ML/AI Engineering roles and research collaborations**
 
 ---
-
 ## 🛠️ Tech Stack
 
 ### 💻 Languages
