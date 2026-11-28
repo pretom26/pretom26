@@ -4,12 +4,6 @@
 Computer Science Undergraduate • ML & AI Enthusiast • Programmer • Martial Artist • Hip-Hop Artist
 </h3>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/pretom-areefin-pranto-a97651290/">LinkedIn</a> •
-  <a href="https://github.com/pretom26">GitHub</a> •
-  <a href="mailto:pretomareefin@gmail.com">Email</a>
-</p>
-
 ---
 
 ## 💻 About Me
@@ -110,7 +104,7 @@ Outside tech, I'm an **award-winning Shaolin Kung Fu instructor** and a **Hip-Ho
 <p align="center">
   <a href="mailto:pretomareefin@gmail.com">📧 Email</a> •
   <a href="https://www.linkedin.com/in/pretom-areefin-pranto-a97651290/">💼 LinkedIn</a> • 
-  <a href="https://github.com/pretom26">💻 GitHub</a>
+  <a href="https://pretom-portfolio.vercel.app/">💻 Portfolio</a>
 </p>
 
 <p align="center">
