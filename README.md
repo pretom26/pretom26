@@ -5,6 +5,7 @@ Computer Science Undergraduate • ML & AI Enthusiast • Programmer • Martial
 </h3>
 
 ---
+![Profile Views](https://nathanchung.dev)
 
 ## 💻 About Me
 
