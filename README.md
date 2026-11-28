@@ -5,7 +5,6 @@ Computer Science Undergraduate • ML & AI Enthusiast • Programmer • Martial
 </h3>
 
 ---
-![Profile Views](https://nathanchung.dev)
 
 ## 💻 About Me
 
@@ -111,3 +110,6 @@ Outside tech, I'm an **award-winning Shaolin Kung Fu instructor** and a **Hip-Ho
 <p align="center">
   <i>"When we hit our lowest point, we are open to the greatest change."</i>
 </p>
+
+## Visitors! Ohayo!
+<img src="https://nathanchung.dev" alt="Visitors" />
