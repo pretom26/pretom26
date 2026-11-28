@@ -112,6 +112,10 @@ Outside tech, I'm an **award-winning Shaolin Kung Fu instructor** and a **Hip-Ho
 </p>
 
 ## Visitors! Ohayo!
-<img src="https://komarev.com" alt="Visitors" />
+
+<p align="center">
+  <img src="https://komarev.com" alt="Visitors" />
+</p>
+
 
 
