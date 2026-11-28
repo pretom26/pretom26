@@ -114,7 +114,7 @@ Outside tech, I'm an **award-winning Shaolin Kung Fu instructor** and a **Hip-Ho
 ## Visitors! Ohayo!
 
 <p align="center">
-  <img src="https://komarev.com" alt="Visitors" />
+  <img src="https://komarev.com/ghpvc/?username=pretom26&label=Visitors&color=blueviolet&style=for-the-badge" alt="Visitors" />
 </p>
 
 
