@@ -112,4 +112,6 @@ Outside tech, I'm an **award-winning Shaolin Kung Fu instructor** and a **Hip-Ho
 </p>
 
 ## Visitors! Ohayo!
-<img src="https://nathanchung.dev" alt="Visitors" />
+<img src="https://komarev.com" alt="Visitors" />
+
+
