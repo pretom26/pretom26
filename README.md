@@ -18,7 +18,7 @@ I'm a **Computer Science undergraduate at BRAC University, Bangladesh**, passion
 
 I'm particularly interested in understanding how intelligent systems work, experimenting with ML models, and developing software that turns ideas into something useful.
 
-Outside tech, I'm an **award-winning Shaolin Kung Fu instructor** and a **Hip-Hop artist** — so my interests naturally sit somewhere between **code, creativity, discipline, and research.** 🥋🎤
+Outside tech, I'm an **award-winning Shaolin Kung Fu instructor** and a **Hip-Hop artist** 🥋🎤
 
 ---
 
@@ -114,5 +114,5 @@ Outside tech, I'm an **award-winning Shaolin Kung Fu instructor** and a **Hip-Ho
 </p>
 
 <p align="center">
-  <i>"Code with logic. Train with discipline. Create with rhythm."</i>
+  <i>"When we hit our lowest point, we are open to the greatest change."</i>
 </p>
